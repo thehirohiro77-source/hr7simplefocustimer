@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
+}
+
+.container {
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+.timer-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+#mode-label {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 10px;
+}
+
+#timer {
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.controls button,
+.session-switch button {
+    margin: 5px;
+    padding: 10px 18px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.controls button {
+    background: #ff7b7b;
+    color: white;
+}
+
+.controls button:hover {
+    background: #ff5252;
+}
+
+.session-switch button {
+    background: rgba(255,255,255,0.2);
+    color: white;
+}
+
+.session-switch button:hover {
+    background: rgba(255,255,255,0.4);
+}
